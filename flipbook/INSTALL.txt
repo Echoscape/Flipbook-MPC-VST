@@ -1,0 +1,29 @@
+ECHOSCAPE FLIPBOOK 1.0 for Akai MPC
+===================================
+
+What it is
+  Chop Lab's 2,100 chop recipes as a plugin of their own. Load a loop, pick a
+  recipe, and Flipbook chops it and plays it back in a new order, in time with
+  your MPC. Change any of the 16 steps by hand, or play the chops from the pads.
+
+Install on a standalone MPC (MPC OS 3.10.1 or later)
+  1. Preferences > Enhancements (Beta): switch on Enable Enhancements and
+     External Plugin Support.
+  2. Copy the folder "ECHOSCAPE - VST - Flipbook" into the "VST2 Plugins" folder
+     at the top of your SD card, USB drive or internal drive.
+  3. Add a plugin track and pick Flipbook. It is an instrument.
+  It can sit beside Chop Lab: they are separate plugins.
+
+The pages
+  RECIPES  Pick a pack, then a recipe. The top shows your loop and the 16 steps.
+  STEPS    Tap a step to place a chop, repeat it, pitch it or play it backwards.
+  CHOP     How the loop is cut with no recipe on, chop starts, pitch, tempo, pads.
+  FIND     Your samples: WAV or MP3 from any folder, on any drive. Files longer
+           than 32 seconds load a part at a time (Earlier and Later).
+           Save Chops writes each chop as a WAV into the open folder.
+
+Good to know
+  - A new track starts with a recipe on and plays when the MPC plays. To play it
+    only from a pad, switch off "Play with the MPC" on STEPS and hold C0.
+  - A "Chop Lab Samples" folder at the top of a drive shows up in FIND.
+  - Pads play the chops from C1 (MIDI 36).

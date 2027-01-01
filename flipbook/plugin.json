@@ -1,0 +1,20 @@
+{
+  "name": "Flipbook",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "EcFb",
+  "category": "Sampler",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "file32": "VST/flipbook-arm32.so",
+  "file64": "VST/flipbook-arm64.so",
+  "macOS-arm64": "VST/macOS-arm64/Flipbook.vst",
+  "macOS-intel64": "VST/macOS-intel64/Flipbook.vst",
+  "windows-intel64": "VST/windows-intel64/flipbook.dll",
+  "description": "2,100 chop recipes in 21 packs: load a loop, pick a recipe, and it is chopped and rearranged in time with the MPC. Change any step by hand.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}
